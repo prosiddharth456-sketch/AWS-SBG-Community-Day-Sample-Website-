@@ -1,0 +1,787 @@
+/* ================================
+   AWS SBG COMMUNITY DAY
+   GLOBAL STYLES
+================================ */
+
+:root {
+    --bg: #080b10;
+    --bg-secondary: #0d1219;
+    --card: #111821;
+    --card-hover: #151f2b;
+
+    --aws-blue: #00a8ff;
+    --aws-blue-light: #55c8ff;
+
+    --text: #f5f7fa;
+    --text-muted: #8995a3;
+
+    --border: rgba(255, 255, 255, 0.09);
+
+    --container: 1180px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+
+/* ================================
+   NAVIGATION
+================================ */
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+
+    background: rgba(8, 11, 16, 0.78);
+    backdrop-filter: blur(16px);
+
+    border-bottom: 1px solid var(--border);
+}
+
+nav {
+    max-width: var(--container);
+    height: 76px;
+
+    margin: auto;
+    padding: 0 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 1.15rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.logo::before {
+    content: "◆ ";
+    color: var(--aws-blue);
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+}
+
+.nav-links a {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--text);
+}
+
+.nav-button {
+    padding: 11px 20px;
+
+    border: 1px solid rgba(0, 168, 255, 0.5);
+    border-radius: 8px;
+
+    color: var(--aws-blue-light);
+
+    transition: 0.3s ease;
+}
+
+.nav-button:hover {
+    background: var(--aws-blue);
+    color: #00111c;
+
+    box-shadow: 0 0 25px rgba(0, 168, 255, 0.25);
+}
+
+
+/* ================================
+   GENERAL SECTIONS
+================================ */
+
+section {
+    max-width: var(--container);
+    margin: auto;
+    padding: 120px 24px;
+}
+
+.section-label {
+    color: var(--aws-blue);
+    font-size: 0.75rem;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+section h2 {
+    font-size: clamp(2.3rem, 5vw, 4.5rem);
+    line-height: 1.05;
+
+    max-width: 850px;
+    margin-bottom: 30px;
+}
+
+section h2 span {
+    color: var(--aws-blue);
+}
+
+section>p:not(.section-label) {
+    max-width: 720px;
+    color: var(--text-muted);
+    font-size: 1.05rem;
+}
+
+
+/* ================================
+   HERO
+================================ */
+
+.hero {
+    min-height: 100vh;
+
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+
+    align-items: center;
+    gap: 60px;
+
+    padding-top: 150px;
+
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+
+    position: absolute;
+
+    width: 600px;
+    height: 600px;
+
+    top: 5%;
+    left: -250px;
+
+    background: rgba(0, 168, 255, 0.08);
+
+    filter: blur(120px);
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.eyebrow {
+    display: inline-block;
+
+    padding: 7px 12px;
+
+    border: 1px solid rgba(0, 168, 255, 0.3);
+    border-radius: 100px;
+
+    color: var(--aws-blue-light);
+
+    font-size: 0.72rem;
+    letter-spacing: 1.5px;
+
+    margin-bottom: 28px;
+
+    background: rgba(0, 168, 255, 0.04);
+}
+
+.hero h1 {
+    font-size: clamp(4rem, 9vw, 8rem);
+
+    line-height: 0.85;
+    letter-spacing: -5px;
+
+    margin-bottom: 35px;
+}
+
+.hero h1 span {
+    color: var(--aws-blue);
+}
+
+.hero-description {
+    max-width: 600px;
+
+    color: var(--text-muted);
+
+    font-size: 1.1rem;
+
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-button,
+.secondary-button {
+    padding: 14px 22px;
+    border-radius: 8px;
+
+    transition: 0.3s ease;
+}
+
+.primary-button {
+    background: var(--aws-blue);
+    color: #00111c;
+
+    font-weight: 700;
+
+    box-shadow: 0 0 30px rgba(0, 168, 255, 0.15);
+}
+
+.primary-button:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 0 35px rgba(0, 168, 255, 0.35);
+}
+
+.secondary-button {
+    border: 1px solid var(--border);
+    color: var(--text-muted);
+}
+
+.secondary-button:hover {
+    border-color: var(--aws-blue);
+    color: var(--text);
+}
+
+.event-info {
+    display: flex;
+
+    gap: 35px;
+
+    margin-top: 60px;
+    padding-top: 25px;
+
+    border-top: 1px solid var(--border);
+}
+
+.event-info div {
+    display: flex;
+    flex-direction: column;
+}
+
+.event-info strong {
+    font-size: 0.85rem;
+}
+
+.event-info span {
+    color: var(--text-muted);
+    font-size: 0.75rem;
+}
+
+
+/* ================================
+   HERO VISUAL
+================================ */
+
+.hero-visual {
+    min-height: 500px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+}
+
+.glow {
+    position: absolute;
+
+    width: 280px;
+    height: 280px;
+
+    background: var(--aws-blue);
+
+    opacity: 0.12;
+
+    filter: blur(80px);
+
+    border-radius: 50%;
+}
+
+.cloud-card {
+    width: 300px;
+    height: 360px;
+
+    position: relative;
+    z-index: 2;
+
+    padding: 35px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+
+    background:
+        linear-gradient(145deg,
+            rgba(255, 255, 255, 0.08),
+            rgba(255, 255, 255, 0.02));
+
+    border: 1px solid rgba(0, 168, 255, 0.25);
+
+    border-radius: 20px;
+
+    backdrop-filter: blur(20px);
+
+    box-shadow:
+        0 30px 80px rgba(0, 0, 0, 0.4),
+        0 0 60px rgba(0, 168, 255, 0.08);
+
+    transform: rotate(4deg);
+
+    transition: 0.5s ease;
+}
+
+.cloud-card:hover {
+    transform: rotate(0deg) translateY(-10px);
+}
+
+.cloud-card span {
+    position: absolute;
+
+    top: 35px;
+    left: 35px;
+
+    font-size: 5rem;
+
+    filter: drop-shadow(0 0 25px rgba(0, 168, 255, 0.5));
+}
+
+.cloud-card h3 {
+    font-size: 1.6rem;
+    margin-bottom: 5px;
+}
+
+.cloud-card p {
+    color: var(--text-muted);
+}
+
+
+/* ================================
+   FEATURES
+================================ */
+
+#highlights {
+    background: var(--bg-secondary);
+
+    max-width: none;
+    padding-left: max(24px, calc((100% - var(--container)) / 2));
+    padding-right: max(24px, calc((100% - var(--container)) / 2));
+}
+
+.feature-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 15px;
+
+    margin-top: 60px;
+}
+
+.feature-grid article {
+    padding: 30px;
+
+    min-height: 250px;
+
+    background: var(--card);
+
+    border: 1px solid var(--border);
+    border-radius: 14px;
+
+    transition: 0.35s ease;
+}
+
+.feature-grid article:hover {
+    transform: translateY(-8px);
+
+    background: var(--card-hover);
+
+    border-color: rgba(0, 168, 255, 0.35);
+
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+.feature-grid span {
+    font-size: 2rem;
+}
+
+.feature-grid h3 {
+    margin: 25px 0 10px;
+    font-size: 1.2rem;
+}
+
+.feature-grid p {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+
+/* ================================
+   SCHEDULE
+================================ */
+
+.schedule-list {
+    margin-top: 55px;
+
+    border-top: 1px solid var(--border);
+}
+
+.schedule-list div {
+    display: grid;
+
+    grid-template-columns: 100px 1fr 1fr;
+
+    gap: 30px;
+
+    padding: 25px 0;
+
+    border-bottom: 1px solid var(--border);
+
+    transition: 0.3s ease;
+}
+
+.schedule-list div:hover {
+    padding-left: 12px;
+    border-color: rgba(0, 168, 255, 0.3);
+}
+
+.schedule-list span {
+    color: var(--aws-blue);
+    font-weight: 700;
+}
+
+.schedule-list h3 {
+    font-size: 1rem;
+}
+
+.schedule-list p {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+
+/* ================================
+   SPEAKERS
+================================ */
+
+.speaker-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+
+    margin-top: 60px;
+}
+
+.speaker-grid article {
+    background: var(--card);
+
+    border: 1px solid var(--border);
+
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    transition: 0.35s ease;
+}
+
+.speaker-grid article:hover {
+    transform: translateY(-8px);
+
+    border-color: rgba(0, 168, 255, 0.35);
+}
+
+.speaker-image {
+    height: 280px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 5rem;
+    font-weight: 900;
+
+    color: rgba(255, 255, 255, 0.08);
+
+    background:
+        radial-gradient(circle at center,
+            rgba(0, 168, 255, 0.15),
+            transparent 60%);
+}
+
+.speaker-grid h3 {
+    padding: 20px 20px 4px;
+}
+
+.speaker-grid p {
+    padding: 0 20px 20px;
+
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+
+
+/* ================================
+   REGISTRATION
+================================ */
+
+#register {
+    max-width: none;
+
+    padding-left: max(24px, calc((100% - 900px) / 2));
+    padding-right: max(24px, calc((100% - 900px) / 2));
+
+    background:
+        radial-gradient(circle at 50% 0%,
+            rgba(0, 168, 255, 0.1),
+            transparent 45%);
+}
+
+#register h2 {
+    margin-bottom: 45px;
+}
+
+form {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 15px;
+}
+
+input,
+select {
+    width: 100%;
+
+    padding: 16px 18px;
+
+    background: var(--card);
+
+    border: 1px solid var(--border);
+    border-radius: 8px;
+
+    color: var(--text);
+
+    outline: none;
+
+    transition: 0.3s ease;
+}
+
+select option {
+    background: var(--card);
+}
+
+input:focus,
+select:focus {
+    border-color: var(--aws-blue);
+
+    box-shadow:
+        0 0 0 3px rgba(0, 168, 255, 0.08);
+}
+
+form button {
+    grid-column: 1 / -1;
+
+    padding: 16px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: var(--aws-blue);
+
+    color: #00111c;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+form button:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 10px 30px rgba(0, 168, 255, 0.2);
+}
+
+.success-message {
+    display: none;
+
+    margin-top: 20px;
+
+    padding: 15px;
+
+    border-radius: 8px;
+
+    background: rgba(0, 168, 255, 0.08);
+
+    border: 1px solid rgba(0, 168, 255, 0.3);
+
+    color: var(--aws-blue-light);
+}
+
+.success-message.show {
+    display: block;
+}
+
+
+/* ================================
+   FOOTER
+================================ */
+
+footer {
+    max-width: var(--container);
+
+    margin: auto;
+
+    padding: 40px 24px;
+
+    border-top: 1px solid var(--border);
+
+    display: flex;
+    justify-content: space-between;
+
+    color: var(--text-muted);
+
+    font-size: 0.8rem;
+}
+
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 900px) {
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-visual {
+        min-height: 350px;
+    }
+
+    .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .speaker-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    section {
+        padding: 80px 20px;
+    }
+
+    nav {
+        padding: 0 20px;
+    }
+
+    .nav-button {
+        padding: 9px 13px;
+        font-size: 0.8rem;
+    }
+
+    .hero {
+        padding-top: 130px;
+    }
+
+    .hero h1 {
+        font-size: 4rem;
+        letter-spacing: -3px;
+    }
+
+    .hero-description {
+        font-size: 1rem;
+    }
+
+    .event-info {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .cloud-card {
+        width: 260px;
+        height: 320px;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .schedule-list div {
+        grid-template-columns: 70px 1fr;
+        gap: 15px;
+    }
+
+    .schedule-list p {
+        grid-column: 2;
+    }
+
+    form {
+        grid-template-columns: 1fr;
+    }
+
+    form button {
+        grid-column: auto;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
